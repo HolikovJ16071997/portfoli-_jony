@@ -1,8 +1,11 @@
+@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Manrope:wght@200..800&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&display=swap');
 /* globol */
 html{
     box-sizing: border-box;
     height: 100%;
     scroll-behavior: smooth;
+    
 }
 *,
 *::before,
@@ -12,14 +15,15 @@ html{
 }
 body{
     display: flex;
+    font-family: 'Bebas Neue';
     flex-direction: column;
     height: 100%;
     padding: 0;
     margin: 0;
     font-size: 16px;
     line-height: 1.5;
-    background-color: #fff;
-    color: #222;
+    background-color: black;
+    color: #fff;
 }
 img{
     max-width: 100%;
@@ -28,16 +32,169 @@ img{
 
 /* conteiner */
 
-.conteiner{
+.container{
     width: 100%;
-    max-width: 1200px;
-    padding-left: 50px;
-    padding-right: 50px;
+    max-width: 1340px;
+    padding-left: 20px;
+    padding-right: 20px;
     margin-left: auto;
     margin-right: auto;
 }
 
 /* main_content */
-.main_content{
+.main-content{
+    margin-top: 30px;
     flex-grow: 1;
+}
+
+.site-main {
+    padding-bottom: 50px;
+    
+}
+.container {
+}
+.site-main__cards {
+    display: flex;
+    
+}
+.card-img {
+    max-width: 100%;
+    margin-right: 50px;
+    width: 600px;
+    padding: 126px 57px;
+    background:#1a1a1a;
+    border-radius: 7px;
+}
+.card-link__img {
+}
+.img-card {
+    max-width: 100%;
+    width: 486px;
+    height: 347px;
+    border-radius: 15px;
+}
+.card-content {
+    display: flex;
+    flex-direction: column;
+    max-width: 100%;
+    width: 600px;
+}
+.card-content__heading {
+ font-family: 'Manrope';
+font-style: normal;
+font-weight: 500;
+font-size: 32px;
+
+}
+.card-content__text {
+font-family: 'Manrope';
+font-style: normal;
+font-weight: 400;
+font-size: 18px;
+line-height: 150%;
+
+
+}
+.main-project__list {
+    margin: 0;
+}
+.main-project__item {
+    list-style: none;
+}
+.main-project__heading {
+
+font-family: 'Manrope';
+font-style: normal;
+font-weight: 600;
+font-size: 16px;
+line-height: 150%;
+text-transform: uppercase;
+color: #FFFFFF;
+
+}
+.main-project__topic {
+}
+.main-project__volue {
+}
+.main-project__value {
+}
+
+/* HEADER */
+
+.header {
+    padding-top: 24px;
+    padding-bottom: 24px;
+}
+.site-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.site-logo {
+    font-size: 18px;
+    text-transform: uppercase;
+    text-decoration: none;
+    color: #fff;
+}
+.header-menu__list {
+    display: block;
+    
+}
+.header-menu__item {
+    list-style: none;
+}
+.header-menu__item:not(:last-child){
+    margin-right: 30px;
+}
+.header-menu__link {
+    text-decoration: none;
+    color: #fff;
+}
+
+/* Hiro */
+.hiro {/* Line 4 */
+
+    padding-bottom: 70px;
+    /* Neutral/Dark Gray */
+    border-bottom: 1px solid #484848;
+    
+   
+}
+.site-hiro {
+    display: flex;
+    justify-content: space-between;
+}
+.hiro-info {
+}
+.hiro-info__heading {
+margin-top: 190px;
+margin-bottom: 0;
+text-transform: uppercase;
+font-style: normal;
+font-weight: 400;
+font-size: 101px;
+line-height: 90%;    
+}
+.hiro-info__text {
+    /* A Sydney based front-end developer passionate about building accessible and user friendly websites. */
+width: 544px;
+/* Body/Medium */
+font-family: 'Manrope';
+font-style: normal;
+font-weight: 400;
+font-size: 18px;
+line-height: 150%;
+/* or 27px */
+/* Neutral/Offwhite */
+color: #C7C7C7;
+/* Inside auto layout */
+}
+.hiro-img {
+  margin-top: 30px;
+}
+.hiro-img__avatar{
+    width: 600px;
+    height: 700px;
+    border-radius: 3%;
 }
